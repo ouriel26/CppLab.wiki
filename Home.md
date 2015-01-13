@@ -1,3 +1,16 @@
 `memset(&my_rect, '\0', sizeof(my_rect));` 
 
 _The frees you from having to set values for every item in the structure_
+
+# Defining Bits
+Bits 0-2: Precedence.
+Bit 3: 0 = Normal Delay, 1 = Low Delay.
+Bits 4: 0 = Normal Throughput, 1 = High Throughput.
+Bits 5: 0 = Normal Relibility, 1 = High Relibility.
+Bit 6-7: Reserved for Future Use.
+
+`// Good code
+const int LOG_FLAG_DU = 1 << 7;// Disable update
+const int LOG_FLAG_DS = 1 << 6;// Disable save
+const int LOG_FLAG_TSD = 1 << 5;// Target save disabled
+const int LOG_FLAG_ETC = 1 << 4; // Enable thres. comp.`
