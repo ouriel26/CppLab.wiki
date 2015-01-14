@@ -9,7 +9,7 @@ Bits 4: 0 = Normal Throughput, 1 = High Throughput.
 Bits 5: 0 = Normal Relibility, 1 = High Relibility.
 Bit 6-7: Reserved for Future Use.
 
-`// Good code`
+`// Good code` _ 
 `const int LOG_FLAG_DU = 1 << 7;// Disable update`
 `const int LOG_FLAG_DS = 1 << 6;// Disable save`
 `const int LOG_FLAG_TSD = 1 << 5;// Target save disabled`
