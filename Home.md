@@ -3,11 +3,11 @@
 _The frees you from having to set values for every item in the structure_
 
 # Defining Bits
-Bits 0-2: Precedence.
-Bit 3: 0 = Normal Delay, 1 = Low Delay.
-Bits 4: 0 = Normal Throughput, 1 = High Throughput.
-Bits 5: 0 = Normal Relibility, 1 = High Relibility.
-Bit 6-7: Reserved for Future Use.
+> Bits 0-2: Precedence.
+> Bit 3: 0 = Normal Delay, 1 = Low Delay.
+> Bits 4: 0 = Normal Throughput, 1 = High Throughput.
+> Bits 5: 0 = Normal Relibility, 1 = High Relibility.
+> Bit 6-7: Reserved for Future Use.
 
 ```c++
 // Good code` 
