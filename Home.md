@@ -25,3 +25,18 @@ struct timestamp {
    unsigned int overflow:4;
 };
 ```
+should be replaced by : 
+
+```C++
+struct timestamp {
+#if __BYTE_ORDER == __LITTLE_ENDIAN
+unsigned int flags:4;
+unsigned int overflow:4;
+#elif __BYTE_ORDER == __BIG_ENDIAN
+unsigned int overflow:4;
+unsigned int flags:4;
+#else
+# error"Please fix <bits/endian.h>"
+#endif
+};
+```
