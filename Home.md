@@ -21,7 +21,7 @@ const int LOG_FLAG_ETC = 1 << 4; // Enable thres. comp
 ## Use Bit fields Carefully
 ```c++
 struct timestamp {
-unsigned int flags:4;
-unsigned int overflow:4;
+   unsigned int flags:4;
+   unsigned int overflow:4;
 };
 ```
