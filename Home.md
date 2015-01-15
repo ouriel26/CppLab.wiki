@@ -45,4 +45,4 @@ struct timestamp {
 * **The Problem:** There are lots of ways of creating a linked list. There are only a few good ones.
 * **The Hack:** The Linux kernel's linked list implementation. (See the file /usr/include/linux/list.h in any kernel source tree.)
 
-[Safety Hacks](SafetyHacks)
+##[Safety Hacks](SafetyHacks)
