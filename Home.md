@@ -2,7 +2,7 @@
 
 _The frees you from having to set values for every item in the structure_
 
-# Defining Bits
+## Defining Bits
 *  Bits 0-2: Precedence.
 *  Bit 3: 0 = Normal Delay, 1 = Low Delay.
 *  Bits 4: 0 = Normal Throughput, 1 = High Throughput.
@@ -16,3 +16,6 @@ _The frees you from having to set values for every item in the structure_
 `const int LOG_FLAG_TSD = 1 << 5;// Target save disabled`
 `const int LOG_FLAG_ETC = 1 << 4; // Enable thres. comp
 ```
+
+
+## Use Bit fields Carefully
