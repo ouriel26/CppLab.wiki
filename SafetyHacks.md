@@ -5,6 +5,7 @@
 
 ```C++
 i = 0;
-// Bad code : Two sub-expressions involving i : i++ and  i ;  The compiler is free to execute them in any order it wants to
+// Bad code : Two sub-expressions involving i : i++ and  i ;  
+//The compiler is free to execute them in any order it wants to
 array[i++] = i; 
 ```
